@@ -145,7 +145,7 @@ describe('pemilihan gelar dan teks', () => {
   it('teks award bulan lalu tanpa frame', () => {
     expect(teksGelar({ kategori: 'undercover', peringkat: 1, musim: '2026-10', sumber: 'award' })).toBe('Juara 1 Undercover Okt 2026');
     expect(teksGelar({ kategori: 'winrate', peringkat: 2, musim: '2026-10', sumber: 'award' })).toBe('#2 Winrate Okt 2026');
-    expect(teksGelar({ kategori: 'mrwhite', peringkat: 2, musim: '2026-11' })).toBe('#2 Mr. White');
+    expect(teksGelar({ kategori: 'mrwhite', peringkat: 2, musim: kodeMusim() })).toBe('#2 Mr. White');
   });
   it('keterangan tap dan notifikasi', () => {
     const s = { userId: 'a', peringkat: 2 as const, kategori: 'mrwhite' as const, main: 25, menang: 16, winrate: 0.64, metrik: 16 };

@@ -5,7 +5,7 @@
   "description": "Game tebak kata Undercover: main online realtime (P2P) atau pass-and-play di satu HP.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/sesuaikan-manifest.mjs",
     "start": "npx serve out",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
